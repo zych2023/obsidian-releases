@@ -47591,5 +47591,12 @@
     "author": "Juan Miguel Dela Cruz",
     "description": "Open your vault in a terminal and launch configurable shell commands. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "issac404/obsidian-terminal-plugin"
+  },
+  {
+    "id": "latex-paste-cleaner",
+    "name": "Latex Paste Cleaner",
+    "author": "zuoye",
+    "description": "Automatically cleans up LaTeX formulas pasted from web pages or AI chats, preserving text formatting.",
+    "repo": "zych2023/latex-paste-cleaner"
   }
 ]
